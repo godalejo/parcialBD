@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registrar Profesor</title>
+</head>
+<body>
+
+  <h1>Registrar Profesor</h1>
+
+  <form id="profesorForm">
+    <label>Nombre:</label><br>
+    <input type="text" id="nombre" required><br><br>
+
+    <label>Apellidos:</label><br>
+    <input type="text" id="apellidos" required><br><br>
+
+    <label>Identificación:</label><br>
+    <input type="text" id="identificacion" required><br><br>
+
+    <label>Estado:</label><br>
+    <input type="text" id="estado" required><br><br>
+
+    <button type="submit">Registrar</button>
+  </form>
+
+  <p id="response"></p>
+
+  <script src="js/sql.js"></script>
+  <hr>
+
+<h2>Consultar Profesores</h2>
+<button id="getAllBtn">Ver todos los profesores</button>
+
+<ul id="getAllResult"></ul>
+</body>
+
+</html>
